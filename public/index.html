@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>HuntCraft</title><link rel="stylesheet" href="app.css"></head><body><main>
+<h1>🗺️ HuntCraft</h1>
+<p>Ask Claude for a treasure hunt. HuntCraft turns it into a live game your teams play on their phones.</p>
+<div class="card"><h2>Try the sample hunt</h2>
+<a class="button" href="play.html?h=demo">Play it</a><a class="button" href="host.html?h=demo#demo">Edit it as host</a><a class="button" href="board.html?h=demo">Leaderboard</a></div>
+<div class="card"><h2>Make your own with Claude</h2>
+<p>1. In Claude, open Settings, then Connectors, and add a custom connector.<br>2. Paste this link: <b id="mcp"></b><br>3. Ask: <i>“Make a 5-stop space treasure hunt for my office in HuntCraft.”</i></p></div>
+</main><script>document.getElementById("mcp").textContent = location.origin + "/mcp";</script></body></html>
